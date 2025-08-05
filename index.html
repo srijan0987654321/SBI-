@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBI Life Insurance Implementation Roadmap</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #003087;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        .timeline {
+            position: relative;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: #003087;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+        }
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            right: -12px;
+            background-color: #fff;
+            border: 4px solid #ff9f00;
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+        .left {
+            left: 0;
+        }
+        .right {
+            left: 50%;
+        }
+        .right::after {
+            left: -13px;
+        }
+        .content {
+            padding: 20px;
+            background-color: #e6f0ff;
+            position: relative;
+            border-radius: 6px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .content h2 {
+            margin-top: 0;
+            color: #003087;
+            font-size: 20px;
+        }
+        .content p {
+            color: #333;
+            font-size: 16px;
+        }
+        .phase {
+            background-color: #ff9f00;
+            color: #fff;
+            padding: 5px 10px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .kpi {
+            font-style: italic;
+            color: #555;
+            font-size: 14px;
+        }
+        @media screen and (max-width: 600px) {
+            .timeline::after {
+                left: 31px;
+            }
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            .timeline-item::after {
+                left: 15px;
+            }
+            .right {
+                left: 0%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SBI Life Insurance Implementation Roadmap</h1>
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="content">
+                    <div class="phase">Phase 1: Short-Term (0-6 Months)</div>
+                    <h2>Awareness Campaigns</h2>
+                    <p>Launch social media campaigns on Instagram, TikTok, and YouTube with influencers. Partner with schools for Insurance Olympiad quizzes with Amazon vouchers.</p>
+                    <p class="kpi">KPI: 10% increase in social media engagement, 5% increase in policy inquiries.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="content">
+                    <div class="phase">Phase 1: Short-Term (0-6 Months)</div>
+                    <h2>Trust Building</h2>
+                    <p>Begin agent training programs to improve product knowledge. Pilot parent-child quiz benefits with premium credits for policyholders.</p>
+                    <p class="kpi">KPI: 90% agent training completion.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="content">
+                    <div class="phase">Phase 1: Short-Term (0-6 Months)</div>
+                    <h2>Digital Onboarding</h2>
+                    <p>Upgrade platforms with AI chatbots for 10-60 min onboarding. Pilot hybrid model with agent support.</p>
+                    <p class="kpi">KPI: 20% reduction in onboarding time.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="content">
+                    <div class="phase">Phase 1: Short-Term (0-6 Months)</div>
+                    <h2>Product Innovation</h2>
+                    <p>Pilot wellness-integrated products (e.g., gym memberships) and hybrid ULIPs in urban/rural markets.</p>
+                    <p class="kpi">KPI: 5% increase in pilot product sales.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="content">
+                    <div class="phase">Phase 2: Medium-Term (6-18 Months)</div>
+                    <h2>Awareness Expansion</h2>
+                    <p>Expand college workshops to Tier-2/3 cities. Launch “Insure Your Future” scholarship quizzes and WhatsApp learning pods.</p>
+                    <p class="kpi">KPI: 15% increase in new policy sales.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="content">
+                    <div class="phase">Phase 2: Medium-Term (6-18 Months)</div>
+                    <h2>Trust and Influence</h2>
+                    <p>Implement “Insure Together” cashback and family Insta-Reels challenges. Establish rural support teams.</p>
+                    <p class="kpi">KPI: 20% improvement in customer satisfaction scores.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="content">
+                    <div class="phase">Phase 2: Medium-Term (6-18 Months)</div>
+                    <h2>Digital and Partnerships</h2>
+                    <p>Integrate AI for personalized experiences. Partner with fintechs for mobile app distribution.</p>
+                    <p class="kpi">KPI: 10% rural market penetration.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="content">
+                    <div class="phase">Phase 2: Medium-Term (6-18 Months)</div>
+                    <h2>Product Expansion</h2>
+                    <p>Roll out hybrid products and micro-premium plans nationwide. Introduce BNPL options.</p>
+                    <p class="kpi">KPI: 10% increase in hybrid product sales.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="content">
+                    <div class="phase">Phase 3: Long-Term (18-36 Months)</div>
+                    <h2>Market Leadership</h2>
+                    <p>Achieve 25% private market share through sustained awareness campaigns and rural outreach.</p>
+                    <p class="kpi">KPI: 25% private market share by FY27.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="content">
+                    <div class="phase">Phase 3: Long-Term (18-36 Months)</div>
+                    <h2>Digital Leadership</h2>
+                    <p>Position as digital leader with 50% policy sales through digital channels. Expand wellness discounts with youth brands.</p>
+                    <p class="kpi">KPI: 50% digital policy sales.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="content">
+                    <div class="phase">Phase 3: Long-Term (18-36 Months)</div>
+                    <h2>Rural Penetration</h2>
+                    <p>Ensure 20% of policies from rural areas via agent-led education and bancassurance.</p>
+                    <p class="kpi">KPI: 20% rural penetration.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="content">
+                    <div class="phase">Phase 3: Long-Term (18-36 Months)</div>
+                    <h2>Trust and Sustainability</h2>
+                    <p>Maintain agent turnover below 5%. Achieve NPS above 70 and claim settlement ratio above 95%.</p>
+                    <p class="kpi">KPI: NPS > 70, claim settlement ratio > 95%.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
